@@ -1,0 +1,10 @@
+{
+    "name": "paypal",
+    "display_name": "PayPal",
+    "description": "Native PayPal redirect integration.",
+    "version": "3.2.3",
+    "author": "Project",
+    "category": "payment",
+    "item_id": null,
+    "has_installer": false
+}
